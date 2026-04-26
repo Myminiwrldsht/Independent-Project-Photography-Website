@@ -1,0 +1,168 @@
+/*Body */
+body {
+    font-family: Aerial, sans_serif;
+    background-color: #f7f2ed;
+    color: #4e3b31;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/*Header*/
+header {
+    background-color: #d8c3b3;
+    color: #3d2b22;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+/*Hero Section*/
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(to bottom, #f7f2ed, #efe4da);
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #5c4335;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: #6f5648;
+}
+
+/*Gallery Section*/
+.gallery {
+    padding: 4rem 2 rem;
+    text-align: center;
+
+}
+
+.gallery h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #5c4335;
+}
+
+.gallery ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minimax(280px, 1fr));
+    gap: 2rem;
+    padding: 0;
+}
+
+/*Polaroid Cards*/
+.polaroid {
+    background: #fffaf6;
+    padding: 1rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(97, 70, 54, 0.18);
+}
+
+.polaroid:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(94, 70, 54, 0.18);
+    transition: all 0.3s ease;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+/*Caption*/
+.caption strong {
+    display: block;
+    font-size: 1.2rem;
+    color: #5a3f31;
+    margin-bottom: 0.5rem;
+    font-family: Georgia, serif;
+
+
+}
+
+.caption p {
+    font-size: 1rem;
+    color: #6d5648;
+    text-align: left
+}
+
+/*Contact Section*/
+section.contact {
+    background-color: #efe4da;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+section.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #5c4335;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fffaf6;
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(94, 70, 54, 0.18);
+    text-align: left;
+
+
+}
+
+label {
+    font-weight: 600;
+    color: #5c4335
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.9rem;
+    margin: 0.5rem 0 1.5rem;
+    border-radius: 12px;
+    font-family: Aerial, sans-serif;
+    background-color: #fffdfb;
+}
+
+/*Submit Button*/
+input[type="submit"] {
+    background-color: #b08968;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+/*Footer*/
+footer {
+    background-color: #d8c3b3;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 1.5rem;
+    color: #4e3b31;
+    margin-top: 2rem;
+}
